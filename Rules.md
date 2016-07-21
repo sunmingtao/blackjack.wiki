@@ -1,0 +1,6 @@
+Rules:
+
+Basic strategy
+
+
+

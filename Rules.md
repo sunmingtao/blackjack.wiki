@@ -3,7 +3,7 @@ Rules:
 * Six standard decks of cards with a shoe.
 * Hole card games — dealer peeks for blackjack on 10s and Ace upcards.
 * The dealer must stand on Soft-17.
-* Blackjack payout is 3 to 2 odds, and sometimes 6 to 5 odds.
+* Blackjack payout is 3 to 2 odds.
 * 21 on split Aces cannot count as a player blackjack.
 * We can double down on any hand total.
 * We can double down after splitting.

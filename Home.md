@@ -17,6 +17,7 @@ Basic strategy chart:
 ![](https://github.com/sunmingtao/blackjack/blob/master/bs_blackjack.png?raw=true)
 
 Key:
+
     S = Stand
     H = Hit
     Dh = Double (if not allowed, then hit)

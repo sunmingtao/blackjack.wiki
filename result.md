@@ -14,12 +14,13 @@
 
 ### Count: Bet when running count > 1
 
+
+### Count: Bet when total count (running count per remaining deck) > 1
+
 | Number of hands saw | Number of hands bet | Winning per 'bet' hand | Winning per 'saw' hand |
 | ------------------- |:-------------------:|-----------------------:| ----------------------:|
 | 89413874            | 28600935            | 1.10                   | 0.35                   |
 | 89411394            | 28576145            | 1.07                   | 0.34                   |
-
-### Count: Bet when total count (running count per remaining deck) > 1
 
 * running count + 1 when seeing 2-6
 * running count - 1 when seeing 10-A

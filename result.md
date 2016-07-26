@@ -16,6 +16,6 @@
 
 ### Count: Bet when total count (running count per remaining deck) > 1
 
-running count + 1 when seeing 2-6
-running count - 1 when seeing 10-A
-running count no change when seeing 7-9
+* running count + 1 when seeing 2-6
+* running count - 1 when seeing 10-A
+* running count no change when seeing 7-9

@@ -11,15 +11,13 @@
 | 89409262        | -0.35            | 
 | 89410149        | -0.38            | 
 | 89413472        | -0.36            | 
-| 89411099?        | -0.37            | 
 
 ### Count: Bet when running count > 1
 
 | Number of hands saw | Number of hands bet | Winning per 'bet' hand | Winning per 'saw' hand |
-| ------------- |:-------------:|-------------:|-------------:|
-| col 3 is      | right-aligned | dsfs|dfd|
-| col 2 is      | centered      | dsfs|dfd|
-| zebra stripes | are neat      | dsfs|dfd|
+| ------------------- |:-------------------:|-----------------------:| ----------------------:|
+| 89413874            | 28600935            | 1.10                   | 0.35                   |
+| 89411394            | 28576145            | 1.07                   | 0.34                   |
 
 ### Count: Bet when total count (running count per remaining deck) > 1
 

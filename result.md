@@ -1,10 +1,10 @@
 ### No Count
 
-| Number of hands        | Winning per hand           |
-| ------------- |:-------------:|
-| col 3 is      | right-aligned | 
-| col 2 is      | centered      | 
-| zebra stripes | are neat      | 
+| Number of hands | Winning per hand |
+| --------------- |:----------------:|
+| 89412575        | -0.35            | 
+| col 2 is        | centered      | 
+| zebra stripes   | are neat      | 
 
 ### Count: Bet when running count > 1
 
@@ -15,3 +15,7 @@
 | zebra stripes | are neat      | dsfs|dfd|
 
 ### Count: Bet when total count (running count per remaining deck) > 1
+
+running count + 1 when seeing 2-6
+running count - 1 when seeing 10-A
+running count no change when seeing 7-9

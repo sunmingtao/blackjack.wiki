@@ -2,7 +2,7 @@
 
 | Number of hands | Winning per hand |
 | --------------- |:----------------:|
-| 89412575        | -0.35            | 
+| 89412575        | -0.36            | 
 | col 2 is        | centered      | 
 | zebra stripes   | are neat      | 
 
